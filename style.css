@@ -367,9 +367,13 @@ a {
 }
 
 .mini-game__number {
+  display: inline-block;
   margin: 0 0 8px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--ink);
   color: #74747e;
   font-size: 12px;
+  line-height: 1.2;
 }
 
 .mini-game__title {
@@ -516,24 +520,24 @@ a {
   }
 
   .welcome__star--one {
-    top: 22%;
-    left: 2%;
+    top: 19%;
+    left: 8%;
   }
 
   .welcome__star--two {
-    top: 17%;
+    top: 15%;
     left: auto;
-    right: 40%;
+    right: 28%;
   }
 
   .welcome__star--three {
-    right: 18%;
-    bottom: 12%;
+    right: 24%;
+    bottom: 14%;
   }
 
   .welcome__star--four {
-    right: 2%;
-    bottom: 24%;
+    right: 4%;
+    bottom: 28%;
     width: 42px;
   }
 
@@ -564,11 +568,26 @@ a {
 
   .mini-game__image,
   .mini-game--reverse .mini-game__image {
-    order: 0;
     width: 100%;
     height: 100%;
     min-height: 260px;
     aspect-ratio: auto;
+  }
+
+  .mini-game__image {
+    order: 1;
+  }
+
+  .mini-game__content {
+    order: 2;
+  }
+
+  .mini-game--reverse .mini-game__image {
+    order: 2;
+  }
+
+  .mini-game--reverse .mini-game__content {
+    order: 1;
   }
 
   .mini-game__content {
