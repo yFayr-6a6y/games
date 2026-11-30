@@ -516,24 +516,24 @@ a {
   }
 
   .welcome__star--one {
-    top: 19%;
-    left: 8%;
+    top: 14%;
+    left: 12%;
   }
 
   .welcome__star--two {
-    top: 15%;
+    top: 18%;
     left: auto;
-    right: 28%;
+    right: 9%;
   }
 
   .welcome__star--three {
-    right: 24%;
-    bottom: 14%;
+    right: 22%;
+    bottom: 12%;
   }
 
   .welcome__star--four {
-    right: 4%;
-    bottom: 28%;
+    right: 8%;
+    bottom: 18%;
     width: 42px;
   }
 
