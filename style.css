@@ -460,10 +460,6 @@ a {
     width: calc(100% - 32px);
   }
 
-  .header {
-    display: none;
-  }
-
   .header__container {
     min-height: 68px;
     justify-content: flex-end;
@@ -497,8 +493,8 @@ a {
 
   .welcome__title {
     width: 100%;
-    max-width: 340px;
-    font-size: clamp(32px, 9vw, 36px);
+    max-width: 360px;
+    font-size: clamp(30px, 8.5vw, 34px);
   }
 
   .welcome__text {
