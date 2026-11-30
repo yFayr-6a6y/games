@@ -478,6 +478,10 @@ a {
     min-height: 520px;
   }
 
+  .welcome {
+    width: 100vw;
+  }
+
   .welcome__container {
     padding-top: 68px;
   }
@@ -508,7 +512,7 @@ a {
 
   .welcome__decoration {
     top: 0;
-    right: -36px;
+    right: 0;
     width: 75%;
     height: 280px;
     object-position: right top;
