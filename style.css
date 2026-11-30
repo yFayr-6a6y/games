@@ -149,8 +149,8 @@ a {
 .welcome__decoration {
   position: absolute;
   top: 0;
-  right: -44px;
-  width: min(56%, 600px);
+  right: 0;
+  width: min(50%, 520px);
   height: 100%;
   object-fit: contain;
   object-position: right center;
@@ -165,12 +165,12 @@ a {
 
 .welcome__star--one {
   top: 18%;
-  left: 2%;
+  left: 12%;
 }
 
 .welcome__star--two {
-  top: 24%;
-  left: 45%;
+  top: 28%;
+  left: 48%;
 }
 
 .welcome__star--three {
