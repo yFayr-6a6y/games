@@ -9,7 +9,6 @@
 <body>
   <header class="header">
     <div class="header__container">
-      <a class="header__logo" href="#welcome">Сайт с мини-играми</a>
       <nav class="header__nav" aria-label="Главная навигация">
         <a class="header__link" href="#games">Об играх</a>
         <a class="header__link" href="#mini-games">Мини-игры</a>
@@ -21,12 +20,12 @@
     <section class="welcome" id="welcome" aria-labelledby="welcome-title">
       <div class="welcome__container">
         <div class="welcome__content">
-          <p class="welcome__label">Новые развлечения каждый день</p>
-          <h1 class="welcome__title" id="welcome-title">Добро пожаловать на мой сайт мини-игр</h1>
+          <h1 class="welcome__title" id="welcome-title">Добро пожаловать<br>на мой сайт мини-игр</h1>
           <p class="welcome__text">
-            Выбирайте игру и проведите время весело и с пользой!
+            Тебе предстоит пройти несколько увлекательных игр.<br>
+            Если готов, нажимай «Поехали!» и приступай.
           </p>
-          <a class="welcome__button" href="#games">Посмотреть</a>
+          <a class="welcome__button" href="#mini-games">Поехали!</a>
         </div>
         <img class="welcome__decoration" src="./img/star_top_big.png" alt="" aria-hidden="true">
         <img class="welcome__star welcome__star--one" src="./img/star_top1.png" alt="" aria-hidden="true">
@@ -42,7 +41,9 @@
       <div class="games__container">
         <h2 class="games__title" id="games-title">Об играх</h2>
         <p class="games__description">
-          Здесь собраны увлекательные мини-игры для тренировки внимания, логики и реакции.
+          В моей коллекции представлено 6 игр на разные темы.<br>
+          Игры несложные — в них может поиграть каждый.<br>
+          Все игры доступны для пользования.
         </p>
 
         <ul class="games__list">
@@ -115,96 +116,54 @@
         <article class="mini-game" id="guess-number" aria-labelledby="guess-number-title">
           <img class="mini-game__image" src="./img/game1.jpg" alt="">
           <div class="mini-game__content">
-            <p class="mini-game__number">Игра 1</p>
             <h3 class="mini-game__title" id="guess-number-title">Угадай число</h3>
-            <p class="mini-game__description">Попробуй угадать загаданное число за минимальное количество попыток.</p>
-            <h4 class="mini-game__subtitle">Правила игры</h4>
-            <ol class="mini-game__rules">
-              <li>Компьютер загадывает число.</li>
-              <li>Вводи свои варианты и следуй подсказкам.</li>
-              <li>Угадай число за наименьшее количество попыток.</li>
-            </ol>
-            <a class="mini-game__button" href="#games">Выбрать игру</a>
+            <p class="mini-game__description">Попробуй угадать случайное число от 1 до 100.</p>
+            <a class="mini-game__button" href="#guess-number">Играть!</a>
           </div>
         </article>
 
         <article class="mini-game mini-game--reverse" id="simple-arithmetic" aria-labelledby="simple-arithmetic-title">
           <img class="mini-game__image" src="./img/game2.jpg" alt="">
           <div class="mini-game__content">
-            <p class="mini-game__number">Игра 2</p>
             <h3 class="mini-game__title" id="simple-arithmetic-title">Простая арифметика</h3>
-            <p class="mini-game__description">Проверь, как быстро и правильно ты умеешь решать примеры.</p>
-            <h4 class="mini-game__subtitle">Правила игры</h4>
-            <ol class="mini-game__rules">
-              <li>Реши пример на сложение, вычитание или умножение.</li>
-              <li>Введи ответ и проверь свою скорость.</li>
-              <li>Продолжай решать примеры и улучшай результат.</li>
-            </ol>
-            <a class="mini-game__button" href="#games">Выбрать игру</a>
+            <p class="mini-game__description">Попробуй решить простые арифметические задачи.</p>
+            <a class="mini-game__button" href="#simple-arithmetic">Играть!</a>
           </div>
         </article>
 
         <article class="mini-game" id="reverse-text" aria-labelledby="reverse-text-title">
           <img class="mini-game__image" src="./img/game3.jpg" alt="">
           <div class="mini-game__content">
-            <p class="mini-game__number">Игра 3</p>
             <h3 class="mini-game__title" id="reverse-text-title">Переверни текст</h3>
-            <p class="mini-game__description">Посмотри, как будет выглядеть слово, написанное задом наперёд.</p>
-            <h4 class="mini-game__subtitle">Правила игры</h4>
-            <ol class="mini-game__rules">
-              <li>Введи любое слово или короткую фразу.</li>
-              <li>Нажми кнопку, чтобы перевернуть текст.</li>
-              <li>Поделись забавным результатом с друзьями.</li>
-            </ol>
-            <a class="mini-game__button" href="#games">Выбрать игру</a>
+            <p class="mini-game__description">Попробуй ввести текст, который будет перевернут вверх ногами.</p>
+            <a class="mini-game__button" href="#reverse-text">Играть!</a>
           </div>
         </article>
 
         <article class="mini-game mini-game--reverse" id="rock-paper-scissors" aria-labelledby="rock-paper-scissors-title">
           <img class="mini-game__image" src="./img/game4.jpg" alt="">
           <div class="mini-game__content">
-            <p class="mini-game__number">Игра 4</p>
             <h3 class="mini-game__title" id="rock-paper-scissors-title">Камень, ножницы, бумага</h3>
             <p class="mini-game__description">Сыграй в популярную игру против компьютера.</p>
-            <h4 class="mini-game__subtitle">Правила игры</h4>
-            <ol class="mini-game__rules">
-              <li>Выбери камень, ножницы или бумагу.</li>
-              <li>Компьютер сделает свой выбор.</li>
-              <li>Камень побеждает ножницы, ножницы — бумагу, бумага — камень.</li>
-            </ol>
-            <a class="mini-game__button" href="#games">Выбрать игру</a>
+            <a class="mini-game__button" href="#rock-paper-scissors">Играть!</a>
           </div>
         </article>
 
         <article class="mini-game" id="quiz" aria-labelledby="quiz-title">
           <img class="mini-game__image" src="./img/game5.jpg" alt="">
           <div class="mini-game__content">
-            <p class="mini-game__number">Игра 5</p>
             <h3 class="mini-game__title" id="quiz-title">Простая викторина</h3>
-            <p class="mini-game__description">Отвечай на вопросы и проверь свои знания.</p>
-            <h4 class="mini-game__subtitle">Правила игры</h4>
-            <ol class="mini-game__rules">
-              <li>Прочитай вопрос и выбери один из вариантов ответа.</li>
-              <li>За каждый правильный ответ начисляется балл.</li>
-              <li>Ответь на все вопросы и узнай свой результат.</li>
-            </ol>
-            <a class="mini-game__button" href="#games">Выбрать игру</a>
+            <p class="mini-game__description">Отвечай на вопросы викторины с вариантами ответов.</p>
+            <a class="mini-game__button" href="#quiz">Играть!</a>
           </div>
         </article>
 
         <article class="mini-game mini-game--reverse" id="color-generator" aria-labelledby="color-generator-title">
           <img class="mini-game__image" src="./img/game6.jpg" alt="">
           <div class="mini-game__content">
-            <p class="mini-game__number">Игра 6</p>
             <h3 class="mini-game__title" id="color-generator-title">Генератор случайных цветов</h3>
-            <p class="mini-game__description">Нажимай на кнопку и найди новые красивые сочетания цветов.</p>
-            <h4 class="mini-game__subtitle">Правила игры</h4>
-            <ol class="mini-game__rules">
-              <li>Нажми кнопку, чтобы получить случайные цвета.</li>
-              <li>Сохрани понравившееся сочетание.</li>
-              <li>Попробуй найти новые яркие комбинации.</li>
-            </ol>
-            <a class="mini-game__button" href="#games">Выбрать игру</a>
+            <p class="mini-game__description">Игра, в которой при клике на кнопку фон меняется на случайный.</p>
+            <a class="mini-game__button" href="#color-generator">Играть!</a>
           </div>
         </article>
       </div>
