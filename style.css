@@ -28,9 +28,7 @@ a {
 }
 
 .header {
-  position: absolute;
-  z-index: 5;
-  width: 100%;
+  display: none;
 }
 
 .header__container,
@@ -109,7 +107,7 @@ a {
   margin: 0;
   max-width: 620px;
   font-size: clamp(44px, 4.2vw, 56px);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.045em;
 }
@@ -154,7 +152,7 @@ a {
 .welcome__decoration {
   position: absolute;
   top: 0;
-  right: -44px;
+  right: calc((100% - 100vw) / 2);
   width: min(56%, 600px);
   height: 100%;
   object-fit: contain;
@@ -480,22 +478,21 @@ a {
     font-size: 12px;
   }
 
-  .welcome,
-  .welcome__container {
-    min-height: 520px;
-  }
-
   .welcome {
+    min-height: 650px;
     width: 100vw;
   }
 
   .welcome__container {
-    padding-top: 68px;
+    min-height: 650px;
+    align-items: center;
+    padding-top: 24px;
   }
 
   .welcome__content {
     width: 100%;
-    padding-top: 90px;
+    padding: 48px 12px 0;
+    text-align: center;
   }
 
   .welcome__label {
@@ -505,12 +502,25 @@ a {
   .welcome__title {
     width: 100%;
     max-width: 360px;
-    font-size: clamp(30px, 8.5vw, 34px);
+    margin: 0 auto;
+    font-size: clamp(38px, 10.7vw, 46px);
+    line-height: 1.08;
+  }
+
+  .welcome__title span {
+    white-space: normal;
   }
 
   .welcome__text {
     max-width: 320px;
-    font-size: 15px;
+    margin: 18px auto 22px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .welcome__button {
+    width: 90%;
+    max-width: 300px;
   }
 
   .welcome__text br {
@@ -518,34 +528,37 @@ a {
   }
 
   .welcome__decoration {
-    top: 0;
-    right: 0;
-    width: 75%;
-    height: 280px;
+    top: -8px;
+    right: calc((100% - 100vw) / 2);
+    width: 350px;
+    height: 220px;
     object-position: right top;
-    opacity: 0.9;
+    opacity: 0.75;
   }
 
   .welcome__star--one {
-    top: 14%;
-    left: 12%;
+    top: 17%;
+    left: 15%;
+    width: 32px;
   }
 
   .welcome__star--two {
-    top: 18%;
+    top: 11%;
     left: auto;
-    right: 9%;
+    right: 65%;
+    width: 20px;
   }
 
   .welcome__star--three {
-    right: 22%;
-    bottom: 12%;
+    right: 10%;
+    bottom: 10%;
+    width: 20px;
   }
 
   .welcome__star--four {
-    right: 8%;
-    bottom: 18%;
-    width: 42px;
+    right: 4%;
+    bottom: 4%;
+    width: 36px;
   }
 
   .ticker {
@@ -568,39 +581,32 @@ a {
 
   .mini-game {
     display: grid;
-    height: 260px;
-    min-height: 260px;
-    grid-template-columns: 1fr 1fr;
+    height: auto;
+    min-height: 0;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
     margin-top: 14px;
   }
 
   .mini-game__image,
   .mini-game--reverse .mini-game__image {
+    grid-column: 1;
+    grid-row: 1;
     width: 100%;
-    height: 100%;
-    min-height: 260px;
-    aspect-ratio: auto;
-  }
-
-  .mini-game__image {
-    order: 1;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 6 / 5;
   }
 
   .mini-game__content {
-    order: 2;
-  }
-
-  .mini-game--reverse .mini-game__image {
-    order: 2;
-  }
-
-  .mini-game--reverse .mini-game__content {
-    order: 1;
+    grid-column: 1;
+    grid-row: 2;
   }
 
   .mini-game__content {
     justify-content: flex-start;
-    padding: 20px 16px;
+    min-height: 190px;
+    padding: 32px 28px 20px;
   }
 
   .mini-game__title {
