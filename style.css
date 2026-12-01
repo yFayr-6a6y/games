@@ -37,7 +37,7 @@ a {
 .welcome__container,
 .games__container,
 .mini-games__container {
-  width: min(1120px, calc(100% - 64px));
+  width: min(1040px, calc(100% - 64px));
   margin: 0 auto;
 }
 
@@ -78,7 +78,7 @@ a {
 }
 
 .welcome {
-  min-height: 560px;
+  min-height: 520px;
   overflow: hidden;
   background: var(--hero) url("./img/fon.svg") center / cover no-repeat;
 }
@@ -86,7 +86,7 @@ a {
 .welcome__container {
   position: relative;
   display: flex;
-  min-height: 560px;
+  min-height: 520px;
   align-items: center;
   padding-top: 60px;
 }
@@ -107,8 +107,8 @@ a {
 
 .welcome__title {
   margin: 0;
-  max-width: 760px;
-  font-size: clamp(44px, 5vw, 64px);
+  max-width: 620px;
+  font-size: clamp(44px, 4.2vw, 56px);
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.045em;
@@ -568,6 +568,7 @@ a {
 
   .mini-game {
     display: grid;
+    height: 260px;
     min-height: 260px;
     grid-template-columns: 1fr 1fr;
     margin-top: 14px;
