@@ -36,6 +36,90 @@ if (quizButton) {
   quizButton.addEventListener('click', runQuiz);
 }
 
+// Игра "Угадай число"
+function runGuessNumberGame() {
+  const secretNumber = Math.floor(Math.random() * 100) + 1;
+
+  while (true) {
+    const answer = prompt('Угадайте число от 1 до 100');
+    if (answer === null) {
+      return;
+    }
+
+    const userNumber = Number(answer);
+    if (!Number.isFinite(userNumber)) {
+      alert('Введите число');
+      continue;
+    }
+
+    if (userNumber === secretNumber) {
+      alert('Вы угадали!');
+      return;
+    }
+
+    alert(userNumber < secretNumber ? 'Загаданное число больше' : 'Загаданное число меньше');
+  }
+}
+
+const guessNumberButton = document.getElementById('guess-number-button');
+if (guessNumberButton) {
+  guessNumberButton.addEventListener('click', runGuessNumberGame);
+}
+
+// Игра "Простая арифметика"
+function runArithmeticGame() {
+  const operations = ['+', '-', '*', '/'];
+  const operation = operations[Math.floor(Math.random() * operations.length)];
+  let firstNumber = Math.floor(Math.random() * 20) + 1;
+  let secondNumber = Math.floor(Math.random() * 20) + 1;
+  let correctAnswer;
+
+  if (operation === '/') {
+    firstNumber = Math.floor(Math.random() * 10) + 1;
+    secondNumber = Math.floor(Math.random() * 10) + 1;
+    correctAnswer = firstNumber / secondNumber;
+  } else if (operation === '+') {
+    correctAnswer = firstNumber + secondNumber;
+  } else if (operation === '-') {
+    correctAnswer = firstNumber - secondNumber;
+  } else {
+    correctAnswer = firstNumber * secondNumber;
+  }
+
+  const answer = prompt(`${firstNumber} ${operation} ${secondNumber}`);
+  if (answer === null) {
+    return;
+  }
+
+  const userAnswer = Number(answer);
+  if (operation === '/' && Number.isFinite(correctAnswer)) {
+    const isCorrect = Math.abs(userAnswer - correctAnswer) < 0.01;
+    alert(isCorrect ? 'Верно!' : `Неверно. Правильный ответ: ${correctAnswer}`);
+  } else {
+    alert(userAnswer === correctAnswer ? 'Верно!' : `Неверно. Правильный ответ: ${correctAnswer}`);
+  }
+}
+
+const arithmeticButton = document.getElementById('arithmetic-button');
+if (arithmeticButton) {
+  arithmeticButton.addEventListener('click', runArithmeticGame);
+}
+
+// Игра "Переверни текст"
+function runReverseTextGame() {
+  const text = prompt('Введите текст');
+  if (text === null) {
+    return;
+  }
+
+  alert(text.split('').reverse().join(''));
+}
+
+const reverseTextButton = document.getElementById('reverse-text-button');
+if (reverseTextButton) {
+  reverseTextButton.addEventListener('click', runReverseTextGame);
+}
+
 // Задание 1
 const numbersForStop = [1, 5, 4, 10, 0, 3];
 for (let i = 0; i < numbersForStop.length; i++) {
