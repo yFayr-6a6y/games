@@ -370,6 +370,8 @@ a {
   margin-top: auto;
   min-width: 136px;
   padding: 0 24px;
+  cursor: pointer;
+  font-family: inherit;
   font-size: 12px;
 }
 
