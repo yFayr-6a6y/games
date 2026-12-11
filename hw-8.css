@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #202027;
+  color: #202027;
+  font-family: Montserrat, Arial, Helvetica, sans-serif;
+}
+
+.lesson {
+  width: min(760px, 100%);
+  margin: 0 auto;
+}
+
+.lesson__header {
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.lesson__back {
+  color: #bcec30;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lesson__title {
+  margin: 24px 0 8px;
+  font-size: clamp(28px, 6vw, 40px);
+}
+
+.lesson__intro {
+  margin: 0;
+  color: #cfcfd7;
+  line-height: 1.5;
+}
+
+.exercise {
+  margin: 16px 0;
+  padding: 24px;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.exercise__title {
+  margin: 0 0 16px;
+  font-size: 19px;
+}
+
+.demo-title {
+  margin: 12px 0 16px;
+  font-size: 24px;
+}
+
+.demo-paragraph,
+.description {
+  line-height: 1.5;
+}
+
+.demo-button {
+  min-height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 24px;
+  background: #202027;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.demo-button:hover,
+.demo-button:focus-visible {
+  transform: translateY(-2px);
+  background: #555560;
+}
+
+.demo-button:focus-visible,
+.lesson__back:focus-visible {
+  outline: 3px solid #8cc51b;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .exercise {
+    padding: 18px;
+  }
+}

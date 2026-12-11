@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика по работе с DOM</title>
+  <link rel="stylesheet" href="./hw-8.css">
+  <script src="./hw-8.js" defer></script>
+</head>
+<body>
+  <main class="lesson">
+    <header class="lesson__header">
+      <a class="lesson__back" href="./index.html">← На сайт с мини-играми</a>
+      <h1 class="lesson__title">Практика по работе с DOM</h1>
+      <p class="lesson__intro">Нажимайте кнопки и проверяйте, как JavaScript изменяет страницу.</p>
+    </header>
+
+    <section class="exercise" id="task-1" aria-labelledby="task-1-title">
+      <h2 class="exercise__title" id="task-1-title">1. Скрытие и показ текста</h2>
+      <h1 class="demo-title">Заголовок можно скрыть</h1>
+      <button class="demo-button" id="toggle-title" type="button">Скрыть</button>
+    </section>
+
+    <section class="exercise" aria-labelledby="task-2-title">
+      <h2 class="exercise__title" id="task-2-title">2. Изменение стиля элемента</h2>
+      <p class="demo-paragraph">Нажмите кнопку, чтобы изменить цвет этого текста.</p>
+      <button class="demo-button" id="change-color" type="button">Изменить цвет</button>
+    </section>
+
+    <section class="exercise" id="task-3" aria-labelledby="task-3-title">
+      <h2 class="exercise__title" id="task-3-title">3. Динамическое изменение текста</h2>
+      <h1 class="demo-title">Исходный заголовок</h1>
+      <button class="demo-button" id="change-text" type="button">Изменить текст</button>
+    </section>
+
+    <section class="exercise exercise--description" id="task-4" aria-labelledby="task-4-title">
+      <h2 class="exercise__title" id="task-4-title">4. Изменение текста по классу</h2>
+      <p class="description">Первое описание для задания 4.</p>
+      <p class="description">Второе описание для задания 4.</p>
+    </section>
+
+    <section class="exercise exercise--description" id="task-5" aria-labelledby="task-5-title">
+      <h2 class="exercise__title" id="task-5-title">5. Работа с querySelectorAll</h2>
+      <p class="description">Абзац с классом description.</p>
+      <p>Абзац без целевого класса — его текст останется прежним.</p>
+      <p class="description">Ещё один абзац с классом description.</p>
+    </section>
+
+    <section class="exercise" aria-labelledby="task-6-title">
+      <h2 class="exercise__title" id="task-6-title">6. Добавление нового элемента</h2>
+      <button class="demo-button" id="append-paragraph" type="button">Добавить элемент</button>
+    </section>
+
+    <section class="exercise task-7" id="task-7" aria-labelledby="task-7-title">
+      <h2 class="exercise__title" id="task-7-title">7. Удаление элемента</h2>
+      <p class="description">Этот первый абзац будет удалён.</p>
+      <p class="description">Этот абзац останется после удаления первого.</p>
+      <button class="demo-button" id="remove-description" type="button">Удалить элемент</button>
+    </section>
+  </main>
+</body>
+</html>
